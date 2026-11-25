@@ -44,3 +44,10 @@
   @apply text-white bg-blue-500;
 }
 
+/* Footer */
+
+.footer {
+  .brand-name {
+    @apply text-blue-500
+  }
+}
