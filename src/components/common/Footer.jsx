@@ -1,15 +1,34 @@
-import {Link} from "react-router-dom"
+import { Link } from "react-router-dom";
+import { COURSES_DATA } from "../../data/coursesData";
+import ltIcon from "../../assets/images/branding/LT_icon.png";
+
 export default function Footer() {
   return (
     <footer className="footer">
-      <Link to="/" className="nav-logo">
-        <span className="logo-icon"><img className="logo-img" src="/src/assets/images/branding/LT_icon.png" alt="LearnTube logo" /></span>
-        <span className="brand-name">
-          LearnTube
-        </span>
-      </Link>
-      <p className="mission">Level-led and structured technology lessons without distractions.</p>
-      <div className="copy-box">
+      <div>
+        <Link to="/" className="nav-logo">
+          <span className="logo-icon"><img className="logo-img" src={ltIcon} alt="" /></span>
+          <span className="brand-name">
+            LearnTube
+          </span>
+        </Link>
+        <p className="mission">Level-led and structured technology lessons without distractions.</p>
+      </div>
+      <nav className="footer-nav" aria-label="Footer">
+        <div className="main-links">
+          <Link to="/">Home</Link>
+          <Link to="/catalog">Catalog</Link>
+          <Link to="/dashboard">Dashboard</Link>
+        </div>
+        <div className="topic-links">
+          {
+            COURSES_DATA?.map((topic) => (
+              <Link key={topic.topicId} to={`/courses/${topic.topicId}`} className="topic-link">{topic.name}</Link>
+            ))
+          }
+        </div>
+      </nav>
+      <div className="cr-box">
         <p>&copy; {new Date().getFullYear()} LearnTube.</p>
         <p>All rights reserved.</p>
       </div>
