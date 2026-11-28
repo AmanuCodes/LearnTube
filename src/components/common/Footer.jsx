@@ -1,13 +1,13 @@
 import { Link } from "react-router-dom";
 import { COURSES_DATA } from "../../data/coursesData";
-import ltIcon from "../../assets/images/branding/LT_icon.png";
+import lt_logo from "../../assets/images/branding/LT_icon.png";
 
 export default function Footer() {
   return (
     <footer className="footer">
       <div>
         <Link to="/" className="nav-logo">
-          <span className="logo-icon"><img className="logo-img" src={ltIcon} alt="" /></span>
+          <span className="logo-icon"><img className="logo-img" src={lt_logo} alt="" /></span>
           <span className="brand-name">
             LearnTube
           </span>

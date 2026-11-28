@@ -1,21 +1,27 @@
 //import { useState, useEffect } from "react";
 import { Link } from "react-router-dom";
-import { COURSES_DATA } from "../data/coursesData.js"
+import { COURSES_DATA } from "../data/coursesData.js";
+
+import html5_img from "../assets/images/icons/tech/HTML5.svg";
+import css3_img from "../assets/images/icons/tech/CSS3.svg";
+import js_img from "../assets/images/icons/tech/JavaScript.svg";
+import react_img from "../assets/images/icons/tech/React.svg";
+import hero_bg from "../assets/images/backgrounds/hero-bg0.jpg";
 
 export default function HomePage() {
   const topicImgMap =
   {
-    0: "../assets/images/icons/tech/HTML5.svg",
-    1: "../assets/images/icons/tech/CSS3.svg",
-    2: "../assets/images/icons/tech/JavaScript.svg",
-    3: "../assets/images/icons/tech/React.svg"
+    0: html5_img,
+    1: css3_img,
+    2: js_img,
+    3: react_img
   }
   return (
     <div>
       <h1>LearnTube - Master Tech skills</h1>
       <section>
         <article>
-          <img src="../assets/images/backgrounds/hero-bg0.jpg" alt="" />
+          <img src={hero_bg} alt="" />
           <h2>Tailored for all levels</h2>
           <button className="start">Start Learning</button>
         </article>

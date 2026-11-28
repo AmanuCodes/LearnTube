@@ -1,4 +1,5 @@
 import { NavLink } from "react-router-dom";
+import lt_logo from "../../assets/images/branding/LT_icon.png";
 
 export default function Navbar() {
   function isTabActive({ isActive }) {
@@ -8,7 +9,7 @@ export default function Navbar() {
   return (
     <header className="nav-bar">
       <NavLink to="/" className="nav-logo">
-        <span className="logo-icon"><img className="logo-img" src="/src/assets/images/branding/LT_icon.png" alt="LearnTube logo" /></span>
+        <span className="logo-icon"><img className="logo-img" src={lt_logo} alt="LearnTube logo" /></span>
         <span className="brand-name">
           LearnTube
         </span>
