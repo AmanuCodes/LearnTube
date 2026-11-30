@@ -2,18 +2,24 @@
 
 @theme {
   --color-navbar-bg: #1d293b;
+  --color-footer-bg: #0f172a;
 }
 
 /* 
 * {
   border: solid 1px red;
 }
+
 /**/
 
 /* Navbar */
 
+.root-layout {
+  @apply grid grid-rows-[auto_1fr_auto] min-h-dvh;
+}
+
 .nav-bar {
-  @apply sticky top-0 z-50 bg-[var(--color-navbar-bg)] grid grid-rows-2 sm:grid-rows-1 grid-cols-1 sm:grid-cols-[auto_1fr]  justify-center content-center justify-items-center items-center gap-2 p-3 md:p-4 lg:p-5;
+  @apply sticky top-0 z-50 bg-[var(--color-navbar-bg)] grid grid-rows-2 sm:grid-rows-1 grid-cols-1 sm:grid-cols-[auto_1fr] justify-center content-center justify-items-center items-center gap-2 p-3 md:p-4 lg:p-5;
 }
 
 .nav-logo {
@@ -37,7 +43,7 @@
 }
 
 .nav-tab {
-  @apply flex-1 sm:flex-initial min-w-0 rounded-md bg-white p-1 md:p-2 lg:p-3 text-center font-extrabold text-blue-500 transition-all duration-100 ease-in-out ;
+  @apply flex-1 sm:flex-initial min-w-0 rounded-md bg-white p-1 md:p-2 lg:p-3 text-center font-extrabold text-blue-500 transition-all duration-100 ease-in-out;
 }
 
 .active-tab {
@@ -47,7 +53,53 @@
 /* Footer */
 
 .footer {
-  .brand-name {
-    @apply text-blue-500
+  @apply flex flex-col gap-y-4 text-white bg-[var(--color-footer-bg)] justify-center p-3;
+}
+
+.brand-tier {
+  @apply grid grid-rows-2 justify-center justify-items-center text-center;
+}
+
+.mission {
+  @apply max-w-19/20 font-normal;
+}
+
+.footer-nav {
+  @apply flex flex-col sm:flex-row sm:justify-center sm:gap-x-8 lg:gap-x-12 gap-y-3 text-center;
+}
+
+.page-links {
+  @apply flex flex-col gap-y-1;
+
+  p {
+    @apply text-2xl font-bold;
   }
+}
+
+.page-links>div {
+  @apply flex flex-col gap-y-2 items-center;
+
+  a {
+    @apply inline-block w-fit text-blue-400 font-medium hover:text-emerald-200 hover:underline hover:underline-offset-4 hover:decoration-2 focus-visible:text-cyan-300 focus-visible:outline-2 focus-visible:outline-solid focus-visible:outline-offset-1 active:text-amber-200 text-lg px-1;
+  }
+}
+
+.topic-links {
+  @apply flex flex-col gap-y-1;
+
+  p {
+    @apply text-2xl font-bold;
+  }
+}
+
+.topic-links>div {
+  @apply flex flex-col gap-y-2 items-center;
+
+  a {
+    @apply inline-block w-fit text-blue-400 font-medium hover:text-emerald-200 hover:underline hover:underline-offset-4 hover:decoration-2 focus-visible:text-cyan-300 focus-visible:outline-2 focus-visible:outline-solid focus-visible:outline-offset-1 active:text-amber-200 text-lg px-1;
+  }
+}
+
+.copyright-box {
+  @apply flex flex-col sm:flex-row sm:gap-x-1 items-center justify-center font-light text-center;
 }
